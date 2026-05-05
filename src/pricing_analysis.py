@@ -1,22 +1,3 @@
-"""
-FlixBus Competitive Pricing Intelligence Engine
-================================================
-Identifies FlixBus routes priced significantly above or below
-the market median compared to competitors on the same route,
-bus category, and departure time window.
-
-Usage:
-    python pricing_analysis.py
-
-Outputs:
-    data/processed/pricing_flags_full.csv       — all FlixBus buses with flags
-    data/processed/pricing_flags_report.xlsx    — colour-coded Excel (flagged only)
-
-Configuration (edit below):
-    OUR_OPERATOR    : Name of our operator in the dataset
-    THRESHOLD       : Price difference threshold for flagging (default 15%)
-    MIN_COMPARABLES : Minimum competitor count to trust a benchmark
-"""
 
 import os
 import pandas as pd
@@ -28,7 +9,7 @@ from openpyxl.utils import get_column_letter
 # ─────────────────────────────────────────────
 # CONFIGURATION
 # ─────────────────────────────────────────────
-DATA_PATH       = "data/raw/dataset.xlsx"   # swap to pd.read_csv if CSV
+DATA_PATH       = "data/raw/dataset.xlsx"   
 OUTPUT_DIR      = "data/processed"
 OUR_OPERATOR    = "Flixbus"
 THRESHOLD       = 0.15   # ±15%
