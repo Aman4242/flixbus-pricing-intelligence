@@ -37,21 +37,9 @@ flixbus-pricing-intelligence/
 ├── src/
 │   └── pricing_analysis.py        # Main pipeline script (production-ready)
 │
-├── notebooks/
-│   └── pricing_analysis.ipynb     # Interactive notebook with step-by-step walkthrough
-│
-├── data/
-│   ├── raw/
-│   │   └── dataset.xlsx           # Source data (826K rows, 32 columns) — not committed
-│   └── processed/
-│       ├── pricing_flags_full.csv         # All FlixBus buses with flags (full output)
-│       └── pricing_flags_report.xlsx      # Colour-coded report (flagged buses only)
-│
 ├── outputs/
-│   └── output_100_rows_sample.xlsx        # Sample output (100 rows) for quick review
-│
-├── assets/
-│   └── pipeline_diagram.png               # Architecture / workflow diagram
+│   └── output_100_rows_sample.xlsx 
+    └── pricing_flags_report_sample.xlsx
 │
 ├── requirements.txt
 ├── .gitignore
