@@ -35,8 +35,7 @@ FlixBus competes with dozens of operators on hundreds of intercity routes. Manua
 flixbus-pricing-intelligence/
 │
 ├── src/
-│   └── pricing_analysis.py        # Main pipeline script (production-ready)
-│
+│   └── pricing_analysis.py      
 ├── outputs/
 │   └── output_100_rows_sample.xlsx 
     └── pricing_flags_report_sample.xlsx
