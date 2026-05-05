@@ -1,0 +1,46 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Virtual environments ─────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# ─── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Raw data (too large / potentially sensitive) ─────────
+data/raw/
+*.csv
+!outputs/*.csv        # allow sample outputs
+
+# ─── Large processed files ────────────────────────────────
+data/processed/pricing_flags_full.csv
+data/processed/pricing_flags_full.xlsx
+
+# ─── OS files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ─── Logs & temp ──────────────────────────────────────────
+*.log
+*.tmp
+*.bak
