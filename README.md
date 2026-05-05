@@ -209,6 +209,5 @@ MIN_COMPARABLES = 3           # Minimum competitors needed to trust the benchmar
 
 ## 👤 Author
 
-**Your Name**
-Data Analyst | Python · pandas · Business Intelligence
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Aman Kumar**
+Data Analyst | Python
